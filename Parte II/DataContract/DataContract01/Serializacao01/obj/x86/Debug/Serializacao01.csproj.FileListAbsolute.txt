@@ -29,3 +29,11 @@ C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segu
 C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula03\Parte II DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.csproj.CoreCompileInputs.cache
 C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula03\Parte II DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.exe
 C:\Users\Mauricio\Documents\MeusDocumentos\Computador - Casa\Apostilas\2021\Segundo Semestre\Santa LinguagemProgramacao\Bim01Aula03\Parte II DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.pdb
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\bin\Debug\Serializacao01.exe.config
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\bin\Debug\Serializacao01.exe
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\bin\Debug\Serializacao01.pdb
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.csproj.AssemblyReference.cache
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.csproj.SuggestedBindingRedirects.cache
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.csproj.CoreCompileInputs.cache
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.exe
+C:\Users\unisanta\Desktop\Bim02Aula08\Parte II\DataContract\DataContract01\Serializacao01\obj\x86\Debug\Serializacao01.pdb

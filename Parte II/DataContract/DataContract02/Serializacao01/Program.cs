@@ -12,26 +12,29 @@ namespace Serializacao01
     {
         static void Main(string[] args)
         {
-            Livro umlivro = new Livro();
+            System.IO.StreamReader file = new System.IO.StreamReader("abril2017.txt");
+            OcorrenciaPonto umaOcorrencia = new OcorrenciaPonto();
+            String linha;
 
-            umlivro.setCodigo("");
-            umlivro.setTitulo("");
-            umlivro.setAutor("");
-            umlivro.setEditora("");
-            umlivro.setAno("");
+            linha = file.ReadLine();
+            while (linha != null)
+            {
+                umaOcorrencia.setProntuario(linha.Substring(0, 15));
+                umaOcorrencia.setData(linha.Substring(15, 6));
+                umaOcorrencia.setHora(linha.Substring(21, 4));
+                umaOcorrencia.setFiller(linha.Substring(25));
 
-            FileStream arquivo = new FileStream("Teste.txt",FileMode.Open);
-            DataContractSerializer obj = new DataContractSerializer(umlivro.GetType());
-            XmlDictionaryReader reader = XmlDictionaryReader.CreateTextReader(arquivo, new XmlDictionaryReaderQuotas());
-            umlivro = (Livro)obj.ReadObject(reader,true);
-            reader.Close();
+                Console.WriteLine(umaOcorrencia.getProntuario());
+                Console.WriteLine(umaOcorrencia.getData());
+                Console.WriteLine(umaOcorrencia.getHora());
+                Console.WriteLine(umaOcorrencia.getFiller());
+                Console.WriteLine();
+                linha = file.ReadLine();
 
-            Console.WriteLine(umlivro.getCodigo());
-            Console.WriteLine(umlivro.getTitulo());
-            Console.WriteLine(umlivro.getAutor());
-            Console.WriteLine(umlivro.getEditora());
-            Console.WriteLine(umlivro.getAno());
+            }
             Console.ReadKey();
+
+
         }
     }
 }
